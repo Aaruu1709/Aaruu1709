@@ -12,7 +12,7 @@
 ## 👨‍💻 About Me
 
 - 💼 Java Full Stack Developer with experience in designing and developing scalable web applications.
-- 🚀 Skilled in building enterprise-level applications using Java, Spring Boot, Microservices, Angular, and React.
+- 🚀 Skilled in building enterprise-level applications using Java, Spring Boot, Microservices, and React.
 - 🔥 Passionate about writing clean, maintainable, and efficient code.
 - 🌱 Currently exploring Cloud Technologies, System Design, and DevOps practices.
 - 💡 Strong understanding of REST APIs, Database Design, SDLC, Agile Methodology, and Design Patterns.
